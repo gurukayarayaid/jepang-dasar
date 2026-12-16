@@ -1,0 +1,22 @@
+{
+  "name": "jepang-dasar",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Aplikasi belajar bahasa Jepang untuk pemula, dengan latihan menulis Kana dan Kanji di layar sentuh.",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/core": "^9.2.0",
+    "hanzi-writer": "^3.7.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.0",
+    "hanzi-writer-data": "^2.0.1",
+    "vite": "^8.4.4"
+  }
+}
