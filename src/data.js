@@ -672,4 +672,3 @@ for (const story of stories) {
 export function getStory(id) {
   return stories.find((story) => story.id === id) ?? null;
 }
-PY
